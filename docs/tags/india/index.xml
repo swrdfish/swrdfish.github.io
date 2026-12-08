@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>India on Swrdfish</title>
+    <link>https://swrdfish.github.io/tags/india/</link>
+    <description>Recent content in India on Swrdfish</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 09 Dec 2026 01:30:00 +0530</lastBuildDate>
+    <atom:link href="https://swrdfish.github.io/tags/india/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The AI Revolution and the End of the Development Ladder</title>
+      <link>https://swrdfish.github.io/tech/2026-12-09-ai-revolution-end-of-development-ladder/</link>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
+      <guid>https://swrdfish.github.io/tech/2026-12-09-ai-revolution-end-of-development-ladder/</guid>
+      <description>&lt;p&gt;In the last couple of months coding agents have reached a superhuman level. I can&amp;rsquo;t find any significant flaw in their output other than the comments they write (the word choices and how often they comment). Using AI, researchers have also been able to crack two of the six remaining Millennium Prize problems: Navier–Stokes and the Riemann hypothesis. The proofs are so large that humans are having trouble grokking them.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

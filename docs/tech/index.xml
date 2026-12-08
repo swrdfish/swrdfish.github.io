@@ -6,8 +6,15 @@
     <description>Recent content in Tech on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 05 Jun 2015 14:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:30:00 +0530</lastBuildDate>
     <atom:link href="https://swrdfish.github.io/tech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The AI Revolution and the End of the Development Ladder</title>
+      <link>https://swrdfish.github.io/tech/2026-12-09-ai-revolution-end-of-development-ladder/</link>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
+      <guid>https://swrdfish.github.io/tech/2026-12-09-ai-revolution-end-of-development-ladder/</guid>
+      <description>&lt;p&gt;In the last couple of months coding agents have reached a superhuman level. I can&amp;rsquo;t find any significant flaw in their output other than the comments they write (the word choices and how often they comment). Using AI, researchers have also been able to crack two of the six remaining Millennium Prize problems: Navier–Stokes and the Riemann hypothesis. The proofs are so large that humans are having trouble grokking them.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Powershell on steroids!</title>
       <link>https://swrdfish.github.io/tech/2015-06-05-powershell-on-steroids/</link>
