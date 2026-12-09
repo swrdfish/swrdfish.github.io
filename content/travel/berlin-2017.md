@@ -1,6 +1,7 @@
 ---
 title: "Berlin"
 date: 2026-04-15
+description: "My first trip abroad: an unexpected work trip to Berlin in 2017."
 draft: false
 tags: []
 images: ["/images/berlin-2017.png"]

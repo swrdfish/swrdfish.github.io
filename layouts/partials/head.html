@@ -5,11 +5,12 @@
   {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
 {{ end }}
 
-{{- if .IsHome -}}
-<meta name="description" content="{{ site.Params.Description }}" />
-{{- else -}}
-<meta name="description" content="{{ .Params.Description }}" />
+{{- $desc := site.Params.Description -}}
+{{- if not .IsHome -}}
+{{- $desc = or .Description (.Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160) site.Params.Description -}}
 {{- end }}
+<meta name="description" content="{{ $desc }}" />
+
 
 <title>
     {{ if .IsHome }}
