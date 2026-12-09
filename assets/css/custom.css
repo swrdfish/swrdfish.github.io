@@ -25,3 +25,9 @@
 .breadcrumbs a:hover {
   text-decoration: underline;
 }
+
+/* More breathing room between paragraphs in post bodies. */
+.single-content p {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
