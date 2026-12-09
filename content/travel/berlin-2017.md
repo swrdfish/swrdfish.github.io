@@ -3,6 +3,7 @@ title: "Berlin"
 date: 2026-04-15
 draft: false
 tags: []
+images: ["/images/berlin-2017.png"]
 ---
 
 ![View from the Berliner Dom](/travel/berlin/IMG_1304.jpg "View from the top of the Berliner Dom")

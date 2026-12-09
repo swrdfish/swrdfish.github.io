@@ -5,6 +5,7 @@ categories: [proxy bypass]
 tags: [tor, proxy, git, ssh]
 jekyll_published: True
 date: 2015-01-08
+images: ["/images/2015-01-08-ssh-and-git-through-tor.png"]
 ---
 
 As I mentioned before our college network has this squid proxy which makes us spend more time configuring our tools to bypass it than doing any actual work. My goal this time was to get ssh working behind the proxy. 

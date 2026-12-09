@@ -5,6 +5,7 @@ categories: []
 tags: []
 jekyll_published: True
 date: 2015-06-05 14:42:00
+images: ["/images/2015-06-05-powershell-on-steroids.png"]
 ---
 
 I'm a linux/unix guy, I've always had heated debates with my "Windows" friends about how good the unix environment is and how the terminal can do magical things.. 

@@ -3,6 +3,7 @@ title: "The AI Revolution and the End of the Development Ladder"
 date: 2026-12-09T01:30:00+05:30
 draft: false
 tags: ["ai", "economics", "india", "future-of-work"]
+images: ["/images/ai-development-ladder.png"]
 ---
 
 In the last couple of months coding agents have reached a superhuman level of performance. I cannot find any significant flaw in their output other than the comments they write (the word choices and frequency of comments). Using AI,  researchers have been able to crack two of the six remaining millennium prize problems: Navier–Stokes and Riemann hypothesis. The proofs are so large that humans are having trouble groking them.

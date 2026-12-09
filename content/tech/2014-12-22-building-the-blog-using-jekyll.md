@@ -4,6 +4,7 @@ date = 2014-12-22 16:34:34
 categories = ['blog', 'web']
 tags = ['Jekyll', 'Github']
 jekyll_published = true
+images = ["/images/2014-12-22-building-the-blog-using-jekyll.png"]
 +++
 
 So, I'm going to give a final shot at blogging. 

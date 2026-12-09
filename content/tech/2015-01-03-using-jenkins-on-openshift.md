@@ -5,6 +5,7 @@ categories: [web-development, openshift]
 tags: [openshift, jenkins, automation]
 jekyll_published: True
 date: 2015-01-03
+images: ["/images/2015-01-03-using-jenkins-on-openshift.png"]
 ---
 
 So I have got my django app running on Openshift. ([how to run django app on Openshift](/tech/2014-12-29-django-on-openshift/))

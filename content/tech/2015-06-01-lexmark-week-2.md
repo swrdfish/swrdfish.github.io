@@ -6,6 +6,7 @@ tags: []
 jekyll_published: True
 date: 2015-06-01 15:36:09
 
+images: ["/images/2015-06-01-lexmark-week-2.png"]
 ---
 
 So one more week just flew past! Progress: not much.. I spent the whole week studying.. 

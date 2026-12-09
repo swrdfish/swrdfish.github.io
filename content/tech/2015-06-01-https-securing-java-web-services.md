@@ -5,6 +5,7 @@ categories: []
 tags: []
 jekyll_published: True
 date: 2015-06-02 15:25:34
+images: ["/images/2015-06-01-https-securing-java-web-services.png"]
 ---
 
 As part of my internship project I had to learn about HTTPS, how it works and how to use HTTPS to secure SOAP based web services written in java.

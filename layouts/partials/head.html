@@ -21,6 +21,9 @@
 
 <link rel="canonical" href="{{ .Permalink }}" />
 
+{{ partial "opengraph.html" . }}
+{{ partial "twitter_cards.html" . }}
+
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}
 

@@ -4,6 +4,7 @@ date = 2026-10-23
 summary = 'A Chrome extension that reads web pages aloud with natural AI voices, in the cloud or entirely in your browser. Supports Kindle Reader too.'
 draft = false
 image = 'player.png'
+images = ["/images/narro.png"]
 +++
 
 I wanted a read-aloud extension that could read from the [Kindle Online Reader](https://read.amazon.in/). The ones I tried used

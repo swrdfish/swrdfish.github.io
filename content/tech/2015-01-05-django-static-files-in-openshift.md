@@ -5,6 +5,7 @@ categories: [web-development, Django, Openshift]
 tags: [Django, Openshift]
 jekyll_published: True
 date: 2015-01-05
+images: ["/images/2015-01-05-django-static-files-in-openshift.png"]
 ---
 
 To serve static files for django use [whitenoise](https://warehouse.python.org/project/whitenoise/).

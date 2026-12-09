@@ -7,6 +7,7 @@ categories: [lexmark]
 tags: [java, jax-ws]
 jekyll_published: True
 
+images: ["/images/2015-05-22-lexmark-week-1.png"]
 ---
 
 So, the summer vacation has started, finally! But no relaxing this time around. I'm doing an internship at a company called [Lexmark](http://www.lexmark.com/en_in.html). The first week here has been pretty interesting.. the people here are cool, friendly. The work environment is also awsome, there are no restrictions or visible structure in the organisation. Very different from what my perception was about an Information Technology company. 
