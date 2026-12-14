@@ -1,4 +1,4 @@
-baseURL = 'https://swrdfish.github.io/'
+baseURL = 'https://swrdfish.dev/'
 languageCode = 'en-us'
 title = 'Swrdfish'
 publishDir = 'docs'

@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Projects on Swrdfish</title>
-    <link>https://swrdfish.github.io/projects/</link>
+    <link>https://swrdfish.dev/projects/</link>
     <description>Recent content in Projects on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://swrdfish.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://swrdfish.dev/projects/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Narro</title>
-      <link>https://swrdfish.github.io/projects/narro/</link>
+      <link>https://swrdfish.dev/projects/narro/</link>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/projects/narro/</guid>
+      <guid>https://swrdfish.dev/projects/narro/</guid>
       <description>A Chrome extension that reads web pages aloud with natural AI voices, in the cloud or entirely in your browser. Supports Kindle Reader too.</description>
     </item>
   </channel>

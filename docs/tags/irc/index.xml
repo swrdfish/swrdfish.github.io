@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>IRC on Swrdfish</title>
-    <link>https://swrdfish.github.io/tags/irc/</link>
+    <link>https://swrdfish.dev/tags/irc/</link>
     <description>Recent content in IRC on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 04 Jan 2015 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://swrdfish.github.io/tags/irc/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://swrdfish.dev/tags/irc/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>IRC through tor</title>
-      <link>https://swrdfish.github.io/tech/2015-01-04-irc-through-tor/</link>
+      <link>https://swrdfish.dev/tech/2015-01-04-irc-through-tor/</link>
       <pubDate>Sun, 04 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tech/2015-01-04-irc-through-tor/</guid>
+      <guid>https://swrdfish.dev/tech/2015-01-04-irc-through-tor/</guid>
       <description>&lt;p&gt;In my college they use squid proxy with only a few open ports. This doesn&amp;rsquo;t allow us to use the irc clients. The solution is to use some application like &lt;a href=&#34;http://xchat.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;XChat&lt;/a&gt;&#xA; through &lt;a href=&#34;https://www.torproject.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Tor&lt;/a&gt;&#xA;. But most irc servers block tor exit nodes. Freenode is also not an exception. But it does allow access through tor. To get connect to freenode through tor follow the instructions &lt;a href=&#34;https://www.freenode.net/irc_servers.shtml#tor&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;here&lt;/a&gt;&#xA; and also &lt;a href=&#34;https://cortman.wordpress.com/2013/03/12/how-to-set-up-xchat-with-tor-sasl/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;here&lt;/a&gt;&#xA;.&lt;/p&gt;</description>
     </item>
   </channel>

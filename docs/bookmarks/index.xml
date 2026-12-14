@@ -2,66 +2,66 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bookmarks on Swrdfish</title>
-    <link>https://swrdfish.github.io/bookmarks/</link>
+    <link>https://swrdfish.dev/bookmarks/</link>
     <description>Recent content in Bookmarks on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sat, 25 Jul 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://swrdfish.github.io/bookmarks/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://swrdfish.dev/bookmarks/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Silen Naihin</title>
-      <link>https://swrdfish.github.io/bookmarks/silennai/</link>
+      <link>https://swrdfish.dev/bookmarks/silennai/</link>
       <pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/silennai/</guid>
+      <guid>https://swrdfish.dev/bookmarks/silennai/</guid>
       <description></description>
     </item>
     <item>
       <title>Paul Graham</title>
-      <link>https://swrdfish.github.io/bookmarks/paul-graham/</link>
+      <link>https://swrdfish.dev/bookmarks/paul-graham/</link>
       <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/paul-graham/</guid>
+      <guid>https://swrdfish.dev/bookmarks/paul-graham/</guid>
       <description></description>
     </item>
     <item>
       <title>Simon Willison’s Weblog</title>
-      <link>https://swrdfish.github.io/bookmarks/simonwillison/</link>
+      <link>https://swrdfish.dev/bookmarks/simonwillison/</link>
       <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/simonwillison/</guid>
+      <guid>https://swrdfish.dev/bookmarks/simonwillison/</guid>
       <description></description>
     </item>
     <item>
       <title>XXIIVV</title>
-      <link>https://swrdfish.github.io/bookmarks/xiivvv/</link>
+      <link>https://swrdfish.dev/bookmarks/xiivvv/</link>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/xiivvv/</guid>
+      <guid>https://swrdfish.dev/bookmarks/xiivvv/</guid>
       <description></description>
     </item>
     <item>
       <title>マリウス</title>
-      <link>https://swrdfish.github.io/bookmarks/%E3%83%9E%E3%83%AA%E3%82%A6%E3%82%B9/</link>
+      <link>https://swrdfish.dev/bookmarks/%E3%83%9E%E3%83%AA%E3%82%A6%E3%82%B9/</link>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/%E3%83%9E%E3%83%AA%E3%82%A6%E3%82%B9/</guid>
+      <guid>https://swrdfish.dev/bookmarks/%E3%83%9E%E3%83%AA%E3%82%A6%E3%82%B9/</guid>
       <description></description>
     </item>
     <item>
       <title>Coding Horror</title>
-      <link>https://swrdfish.github.io/bookmarks/coding-horror/</link>
+      <link>https://swrdfish.dev/bookmarks/coding-horror/</link>
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/coding-horror/</guid>
+      <guid>https://swrdfish.dev/bookmarks/coding-horror/</guid>
       <description></description>
     </item>
     <item>
       <title>Hacker News</title>
-      <link>https://swrdfish.github.io/bookmarks/hacker-news/</link>
+      <link>https://swrdfish.dev/bookmarks/hacker-news/</link>
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/hacker-news/</guid>
+      <guid>https://swrdfish.dev/bookmarks/hacker-news/</guid>
       <description></description>
     </item>
     <item>
       <title>Peter Steinberger blog</title>
-      <link>https://swrdfish.github.io/bookmarks/steipete/</link>
+      <link>https://swrdfish.dev/bookmarks/steipete/</link>
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/bookmarks/steipete/</guid>
+      <guid>https://swrdfish.dev/bookmarks/steipete/</guid>
       <description></description>
     </item>
   </channel>

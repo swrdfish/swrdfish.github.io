@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Automation on Swrdfish</title>
-    <link>https://swrdfish.github.io/tags/automation/</link>
+    <link>https://swrdfish.dev/tags/automation/</link>
     <description>Recent content in Automation on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sat, 03 Jan 2015 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://swrdfish.github.io/tags/automation/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://swrdfish.dev/tags/automation/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Using jenkins on openshift</title>
-      <link>https://swrdfish.github.io/tech/2015-01-03-using-jenkins-on-openshift/</link>
+      <link>https://swrdfish.dev/tech/2015-01-03-using-jenkins-on-openshift/</link>
       <pubDate>Sat, 03 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tech/2015-01-03-using-jenkins-on-openshift/</guid>
-      <description>&lt;p&gt;So I have got my django app running on Openshift. (&lt;a href=&#34;https://swrdfish.github.io/tech/2014-12-29-django-on-openshift/&#34;&gt;how to run django app on Openshift&lt;/a&gt;&#xA;)&#xA;Now I wanted to automate the deployment of the app from a Github repo. The tool people use to do this is called Jenkins. So here&amp;rsquo;s the rundown of what I have been able to achieve.&lt;/p&gt;</description>
+      <guid>https://swrdfish.dev/tech/2015-01-03-using-jenkins-on-openshift/</guid>
+      <description>&lt;p&gt;So I have got my django app running on Openshift. (&lt;a href=&#34;https://swrdfish.dev/tech/2014-12-29-django-on-openshift/&#34;&gt;how to run django app on Openshift&lt;/a&gt;&#xA;)&#xA;Now I wanted to automate the deployment of the app from a Github repo. The tool people use to do this is called Jenkins. So here&amp;rsquo;s the rundown of what I have been able to achieve.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

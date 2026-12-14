@@ -2,129 +2,129 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Swrdfish</title>
-    <link>https://swrdfish.github.io/tags/</link>
+    <link>https://swrdfish.dev/tags/</link>
     <description>Recent content in Tags on Swrdfish</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 09 Dec 2026 01:30:00 +0530</lastBuildDate>
-    <atom:link href="https://swrdfish.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://swrdfish.dev/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ai</title>
-      <link>https://swrdfish.github.io/tags/ai/</link>
+      <link>https://swrdfish.dev/tags/ai/</link>
       <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
-      <guid>https://swrdfish.github.io/tags/ai/</guid>
+      <guid>https://swrdfish.dev/tags/ai/</guid>
       <description></description>
     </item>
     <item>
       <title>Economics</title>
-      <link>https://swrdfish.github.io/tags/economics/</link>
+      <link>https://swrdfish.dev/tags/economics/</link>
       <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
-      <guid>https://swrdfish.github.io/tags/economics/</guid>
+      <guid>https://swrdfish.dev/tags/economics/</guid>
       <description></description>
     </item>
     <item>
       <title>Future-of-Work</title>
-      <link>https://swrdfish.github.io/tags/future-of-work/</link>
+      <link>https://swrdfish.dev/tags/future-of-work/</link>
       <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
-      <guid>https://swrdfish.github.io/tags/future-of-work/</guid>
+      <guid>https://swrdfish.dev/tags/future-of-work/</guid>
       <description></description>
     </item>
     <item>
       <title>India</title>
-      <link>https://swrdfish.github.io/tags/india/</link>
+      <link>https://swrdfish.dev/tags/india/</link>
       <pubDate>Wed, 09 Dec 2026 01:30:00 +0530</pubDate>
-      <guid>https://swrdfish.github.io/tags/india/</guid>
+      <guid>https://swrdfish.dev/tags/india/</guid>
       <description></description>
     </item>
     <item>
       <title>Java</title>
-      <link>https://swrdfish.github.io/tags/java/</link>
+      <link>https://swrdfish.dev/tags/java/</link>
       <pubDate>Fri, 22 May 2015 11:26:59 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/java/</guid>
+      <guid>https://swrdfish.dev/tags/java/</guid>
       <description></description>
     </item>
     <item>
       <title>Jax-Ws</title>
-      <link>https://swrdfish.github.io/tags/jax-ws/</link>
+      <link>https://swrdfish.dev/tags/jax-ws/</link>
       <pubDate>Fri, 22 May 2015 11:26:59 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/jax-ws/</guid>
+      <guid>https://swrdfish.dev/tags/jax-ws/</guid>
       <description></description>
     </item>
     <item>
       <title>Git</title>
-      <link>https://swrdfish.github.io/tags/git/</link>
+      <link>https://swrdfish.dev/tags/git/</link>
       <pubDate>Thu, 08 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/git/</guid>
+      <guid>https://swrdfish.dev/tags/git/</guid>
       <description></description>
     </item>
     <item>
       <title>Proxy</title>
-      <link>https://swrdfish.github.io/tags/proxy/</link>
+      <link>https://swrdfish.dev/tags/proxy/</link>
       <pubDate>Thu, 08 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/proxy/</guid>
+      <guid>https://swrdfish.dev/tags/proxy/</guid>
       <description></description>
     </item>
     <item>
       <title>Ssh</title>
-      <link>https://swrdfish.github.io/tags/ssh/</link>
+      <link>https://swrdfish.dev/tags/ssh/</link>
       <pubDate>Thu, 08 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/ssh/</guid>
+      <guid>https://swrdfish.dev/tags/ssh/</guid>
       <description></description>
     </item>
     <item>
       <title>Tor</title>
-      <link>https://swrdfish.github.io/tags/tor/</link>
+      <link>https://swrdfish.dev/tags/tor/</link>
       <pubDate>Thu, 08 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/tor/</guid>
+      <guid>https://swrdfish.dev/tags/tor/</guid>
       <description></description>
     </item>
     <item>
       <title>Django</title>
-      <link>https://swrdfish.github.io/tags/django/</link>
+      <link>https://swrdfish.dev/tags/django/</link>
       <pubDate>Mon, 05 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/django/</guid>
+      <guid>https://swrdfish.dev/tags/django/</guid>
       <description></description>
     </item>
     <item>
       <title>Openshift</title>
-      <link>https://swrdfish.github.io/tags/openshift/</link>
+      <link>https://swrdfish.dev/tags/openshift/</link>
       <pubDate>Mon, 05 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/openshift/</guid>
+      <guid>https://swrdfish.dev/tags/openshift/</guid>
       <description></description>
     </item>
     <item>
       <title>IRC</title>
-      <link>https://swrdfish.github.io/tags/irc/</link>
+      <link>https://swrdfish.dev/tags/irc/</link>
       <pubDate>Sun, 04 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/irc/</guid>
+      <guid>https://swrdfish.dev/tags/irc/</guid>
       <description></description>
     </item>
     <item>
       <title>Automation</title>
-      <link>https://swrdfish.github.io/tags/automation/</link>
+      <link>https://swrdfish.dev/tags/automation/</link>
       <pubDate>Sat, 03 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/automation/</guid>
+      <guid>https://swrdfish.dev/tags/automation/</guid>
       <description></description>
     </item>
     <item>
       <title>Jenkins</title>
-      <link>https://swrdfish.github.io/tags/jenkins/</link>
+      <link>https://swrdfish.dev/tags/jenkins/</link>
       <pubDate>Sat, 03 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/jenkins/</guid>
+      <guid>https://swrdfish.dev/tags/jenkins/</guid>
       <description></description>
     </item>
     <item>
       <title>Github</title>
-      <link>https://swrdfish.github.io/tags/github/</link>
+      <link>https://swrdfish.dev/tags/github/</link>
       <pubDate>Mon, 22 Dec 2014 16:34:34 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/github/</guid>
+      <guid>https://swrdfish.dev/tags/github/</guid>
       <description></description>
     </item>
     <item>
       <title>Jekyll</title>
-      <link>https://swrdfish.github.io/tags/jekyll/</link>
+      <link>https://swrdfish.dev/tags/jekyll/</link>
       <pubDate>Mon, 22 Dec 2014 16:34:34 +0000</pubDate>
-      <guid>https://swrdfish.github.io/tags/jekyll/</guid>
+      <guid>https://swrdfish.dev/tags/jekyll/</guid>
       <description></description>
     </item>
   </channel>
