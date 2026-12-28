@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://swrdfish.dev/bookmarks/</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://swrdfish.dev/</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://swrdfish.dev/bookmarks/inverted-passion/</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://swrdfish.dev/bookmarks/patrick-collison/</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://swrdfish.dev/tags/ai/</loc>
     <lastmod>2026-12-09T01:30:00+05:30</lastmod>
   </url><url>
@@ -9,9 +21,6 @@
     <lastmod>2026-12-09T01:30:00+05:30</lastmod>
   </url><url>
     <loc>https://swrdfish.dev/tags/future-of-work/</loc>
-    <lastmod>2026-12-09T01:30:00+05:30</lastmod>
-  </url><url>
-    <loc>https://swrdfish.dev/</loc>
     <lastmod>2026-12-09T01:30:00+05:30</lastmod>
   </url><url>
     <loc>https://swrdfish.dev/tags/india/</loc>
@@ -31,9 +40,6 @@
   </url><url>
     <loc>https://swrdfish.dev/projects/</loc>
     <lastmod>2026-10-23T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://swrdfish.dev/bookmarks/</loc>
-    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://swrdfish.dev/bookmarks/silennai/</loc>
     <lastmod>2026-07-25T00:00:00+00:00</lastmod>
